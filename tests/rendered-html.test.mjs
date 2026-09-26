@@ -96,6 +96,16 @@ test("all corporate routes render directly", async () => {
   }
 });
 
+test("product page presents all three deployment options in every language", async () => {
+  for (const path of ["/product/", "/zh-hk/product/", "/zh-cn/product/"]) {
+    const html = await (await render(path)).text();
+    assert.match(html, /Mantle Managed/);
+    assert.match(html, /Mantle Private Cloud/);
+    assert.match(html, /Bring Your Own Model/);
+    assert.ok(html.indexOf("Mantle Managed") < html.indexOf("demo-route"), path);
+  }
+});
+
 test("all public routes are available in Traditional and Simplified Chinese", async () => {
   const routes = ["", "product/", "how-it-works/", "use-cases/", "vision/", "company/", "contact/", "privacy/", "terms/"];
   for (const locale of ["zh-hk", "zh-cn"]) {

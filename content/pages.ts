@@ -1,5 +1,44 @@
 import type { Locale } from "./i18n";
 
+export const deploymentCopy = {
+  en: {
+    eyebrow: "Three ways to deploy",
+    title: "Choose how Mantle runs for your organisation.",
+    intro: "Every option uses the same Mantle workspace and governance controls. The difference is who manages the environment, where data is kept and which AI models are connected.",
+    audienceLabel: "Best for",
+    common: "The same employee experience, data controls, human approvals and evidence records come with every option.",
+    options: [
+      { name: "Mantle Managed", label: "Fastest to launch", description: "Mantle provides and runs the workspace, approved AI connection and product updates. Your team signs in and starts working without setting up its own model account.", features: ["Mantle-managed AI and infrastructure", "Built-in data treatment, approvals and records", "Simple onboarding for teams"], audience: "SMEs, professional teams and first pilots" },
+      { name: "Mantle Private Cloud", label: "Dedicated environment", description: "Mantle is deployed in a dedicated cloud environment with the organisation's chosen region, storage and access controls. Mantle can operate it with the client's technology team.", features: ["Dedicated application and data environment", "Customer-selected region, storage and keys", "Stronger network and access controls"], audience: "Banks, law firms and regulated organisations" },
+      { name: "Bring Your Own Model", label: "Maximum model choice", description: "Connect an existing commercial or privately hosted model to Mantle. Employees keep one familiar workspace while the organisation keeps its model contract, account and routing choices.", features: ["Use an existing model account or private model", "Keep Mantle policies, approvals and records", "Change model routes without retraining staff"], audience: "Organisations with existing AI contracts or internal models" },
+    ],
+  },
+  "zh-hk": {
+    eyebrow: "三種部署方式",
+    title: "選擇最適合公司的使用方式。",
+    intro: "三個方案均使用同一個 Mantle 工作平台及管控功能，分別在系統由誰管理、資料存放位置及可連接的 AI 模型上提供不同選擇。",
+    audienceLabel: "適合",
+    common: "無論選擇哪個方案，員工操作方式、資料管控、人工審批及使用紀錄都保持一致。",
+    options: [
+      { name: "Mantle Managed", label: "最快開始使用", description: "Mantle 負責準備及管理工作平台、獲准使用的 AI 連接和系統更新。團隊登入即可使用，毋須自行開設或設定模型帳戶。", features: ["AI 及系統由 Mantle 管理", "內置資料處理、審批及使用紀錄", "團隊可快速開始試用"], audience: "中小企、專業團隊及首次 AI 試行" },
+      { name: "Mantle Private Cloud", label: "專屬環境", description: "Mantle 部署在公司的專屬雲端環境，可按要求選擇地區、儲存方式及存取權限，並由 Mantle 與客戶的技術團隊共同管理。", features: ["專屬應用程式及資料環境", "按客戶要求設定地區、儲存及密鑰", "更嚴格的網絡及存取管控"], audience: "銀行、律師事務所及受監管機構" },
+      { name: "Bring Your Own Model", label: "模型選擇更靈活", description: "把公司現有的商用或內部 AI 模型連接至 Mantle。員工繼續使用同一個工作平台，公司則保留自己的模型合約、帳戶及路由選擇。", features: ["使用現有模型帳戶或內部模型", "保留 Mantle 的管控、審批及紀錄", "更換模型時毋須員工重新學習"], audience: "已有 AI 合約、雲端服務或內部模型的公司" },
+    ],
+  },
+  "zh-cn": {
+    eyebrow: "三种部署方式",
+    title: "选择最适合企业的使用方式。",
+    intro: "三个方案均使用同一个 Mantle 工作平台及管控功能，区别在于系统由谁管理、数据存放位置及可连接的 AI 模型。",
+    audienceLabel: "适合",
+    common: "无论选择哪个方案，员工操作方式、数据管控、人工审批及使用记录都保持一致。",
+    options: [
+      { name: "Mantle Managed", label: "最快开始使用", description: "Mantle 负责准备及管理工作平台、已批准的 AI 连接和系统更新。团队登录即可使用，无需自行开设或配置模型账户。", features: ["AI 及系统由 Mantle 管理", "内置数据处理、审批及使用记录", "团队可快速开始试用"], audience: "中小企业、专业团队及首次 AI 试点" },
+      { name: "Mantle Private Cloud", label: "专属环境", description: "Mantle 部署在企业的专属云端环境，可按要求选择地区、存储方式及访问权限，并由 Mantle 与客户的技术团队共同管理。", features: ["专属应用及数据环境", "按客户要求配置地区、存储及密钥", "更严格的网络及访问管控"], audience: "银行、律师事务所及受监管机构" },
+      { name: "Bring Your Own Model", label: "模型选择更灵活", description: "把企业现有的商用或内部 AI 模型连接至 Mantle。员工继续使用同一个工作平台，企业则保留自己的模型合同、账户及路由选择。", features: ["使用现有模型账户或内部模型", "保留 Mantle 的管控、审批及记录", "更换模型时无需员工重新学习"], audience: "已有 AI 合同、云服务或内部模型的企业" },
+    ],
+  },
+} as const satisfies Record<Locale, object>;
+
 export const pageCopy = {
   en: {
     home: {
