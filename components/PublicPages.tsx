@@ -8,7 +8,7 @@ import { PilotCta } from "./PilotCta";
 import { ProductDemo } from "./ProductDemo";
 import { StrategicEcosystem } from "./StrategicEcosystem";
 import { contentByLocale, interfaceCopy, localizedPath, type Locale } from "../content/i18n";
-import { pageCopy } from "../content/pages";
+import { deploymentCopy, pageCopy } from "../content/pages";
 
 function languageTag(locale: Locale) {
   return locale === "zh-hk" ? "zh-Hant" : locale === "zh-cn" ? "zh-Hans" : "en";
@@ -130,8 +130,19 @@ export function PublicHome({ locale = "en" }: { locale?: Locale }) {
 }
 
 export function PublicProduct({ locale = "en" }: { locale?: Locale }) {
-  const c = contentByLocale[locale]; const p = pageCopy[locale].product; const ui = interfaceCopy[locale];
+  const c = contentByLocale[locale]; const p = pageCopy[locale].product; const deployment = deploymentCopy[locale]; const ui = interfaceCopy[locale];
   return <MarketingPage locale={locale} route="product" eyebrow={p.eyebrow} title={p.title} intro={p.intro}>
+    <section className="route-section deployment-section" id="deployment-options" aria-labelledby="deployment-title"><div className="shell">
+      <div className="deployment-heading"><div className="section-heading narrow"><p className="eyebrow">{deployment.eyebrow}</p><h2 id="deployment-title">{deployment.title}</h2></div><p>{deployment.intro}</p></div>
+      <div className="deployment-grid">{deployment.options.map((option, index) => <article className={`deployment-card deployment-card-${index + 1}`} key={option.name}>
+        <header><span>{String(index + 1).padStart(2, "0")}</span><small>{option.label}</small></header>
+        <h3>{option.name}</h3>
+        <p>{option.description}</p>
+        <ul>{option.features.map((feature) => <li key={feature}><span aria-hidden="true">✓</span>{feature}</li>)}</ul>
+        <footer><small>{deployment.audienceLabel}</small><strong>{option.audience}</strong></footer>
+      </article>)}</div>
+      <p className="deployment-common"><span aria-hidden="true">✓</span>{deployment.common}</p>
+    </div></section>
     <section className="route-section demo-route"><div className="shell"><div className="section-heading narrow"><p className="eyebrow">{p.demoEyebrow}</p><h2>{p.demoTitle}</h2><p>{c.demo.body}</p></div><div className="demo-frame"><ProductDemo video={c.demo.video} locale={locale} /></div></div></section>
     <section className="route-section route-paper"><div className="shell"><div className="section-heading"><p className="eyebrow">{p.controlsEyebrow}</p><h2>{p.controlsTitle}</h2></div><div className="control-language" aria-label={p.controlsEyebrow}>{c.controls.map((control, index) => <span key={control}><i>{String(index + 1).padStart(2, "0")}</i>{control}</span>)}</div></div></section>
     <section className="route-section route-silver"><div className="shell"><div className="section-heading"><p className="eyebrow">{p.capabilitiesEyebrow}</p><h2>{p.capabilitiesTitle}</h2></div><p className="swipe-cue" aria-hidden="true">{ui.swipe}</p><div className="capability-list mobile-rail" role="region" aria-label={p.capabilitiesEyebrow}>{c.capabilities.map((item, index) => <article key={item.title}><span className="capability-number">{String(index + 1).padStart(2, "0")}</span><div><h3>{item.title}</h3><p>{item.body}</p></div><small>{item.status}</small></article>)}</div></div></section>
