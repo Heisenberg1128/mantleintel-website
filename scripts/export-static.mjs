@@ -54,6 +54,10 @@ RewriteEngine On
 RewriteCond %{HTTP_HOST} ^www\\.mantleintel\\.com$ [NC]
 RewriteRule ^(.*)$ https://mantleintel.com/$1 [R=301,L]
 
+<FilesMatch "\\.(zip|tar|gz)$">
+  Require all denied
+</FilesMatch>
+
 ErrorDocument 404 /404.html
 `;
 await writeFile(resolve(output, ".htaccess"), htaccess);
