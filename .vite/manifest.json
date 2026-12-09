@@ -1,38 +1,64 @@
 {
-  "_framework-BgSIrAUN.js": {
-    "file": "_next/static/chunks/framework-BgSIrAUN.js",
-    "name": "framework",
-    "imports": [
-      "_rolldown-runtime-C60lm6uB.js"
-    ]
-  },
-  "_rolldown-runtime-C60lm6uB.js": {
-    "file": "_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+  "_D1LBcbs1.js": {
+    "file": "_next/static/chunks/D1LBcbs1.js",
     "name": "rolldown-runtime"
   },
-  "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-BoCIWy-4.js",
-    "name": "layout-segment-context",
-    "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
-    "isDynamicEntry": true,
+  "_DU2wvZ8E.js": {
+    "file": "_next/static/chunks/DU2wvZ8E.js",
+    "name": "vinext",
     "imports": [
-      "_rolldown-runtime-C60lm6uB.js",
-      "virtual:vinext-app-browser-entry",
-      "_framework-BgSIrAUN.js"
+      "_D1LBcbs1.js",
+      "_DsgDMbGi.js"
+    ]
+  },
+  "_DsgDMbGi.js": {
+    "file": "_next/static/chunks/DsgDMbGi.js",
+    "name": "framework",
+    "imports": [
+      "_D1LBcbs1.js"
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-DbkbZSif.js",
+    "file": "_next/static/chunks/AjK693yQ.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
     "imports": [
-      "_rolldown-runtime-C60lm6uB.js",
-      "_framework-BgSIrAUN.js"
+      "_D1LBcbs1.js",
+      "_DsgDMbGi.js",
+      "_DU2wvZ8E.js"
     ],
     "dynamicImports": [
-      "virtual:vinext-app-browser-entry",
-      "node_modules/vinext/dist/shims/layout-segment-context.js"
+      "virtual:vinext-app-route-manifest"
+    ]
+  },
+  "virtual:vinext-app-route-manifest": {
+    "file": "_next/static/chunks/DFNn4ObT.js",
+    "name": "_virtual_vinext-app-route-manifest",
+    "src": "virtual:vinext-app-route-manifest",
+    "isDynamicEntry": true
+  },
+  "virtual:vinext-client-reference-chunks": {
+    "file": "_next/static/chunks/Cj8CFzTg.js",
+    "name": "_virtual_vinext-client-reference-chunks",
+    "src": "virtual:vinext-client-reference-chunks",
+    "isEntry": true,
+    "imports": [
+      "_DU2wvZ8E.js"
+    ],
+    "dynamicImports": [
+      "virtual:vinext-client-reference-module/15c18cfaeeff/layout-segment-context"
+    ]
+  },
+  "virtual:vinext-client-reference-module/15c18cfaeeff/layout-segment-context": {
+    "file": "_next/static/chunks/DcT_zkl7.js",
+    "name": "layout-segment-context",
+    "src": "virtual:vinext-client-reference-module/15c18cfaeeff/layout-segment-context",
+    "isDynamicEntry": true,
+    "imports": [
+      "_D1LBcbs1.js",
+      "_DU2wvZ8E.js",
+      "_DsgDMbGi.js"
     ]
   }
 }
