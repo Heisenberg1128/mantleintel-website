@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Analytics } from "../components/Analytics";
 import { contentByLocale } from "../content/i18n";
-const siteContent = contentByLocale["zh-hk"];
+const siteContent = contentByLocale.en;
 import "./globals.css";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
@@ -12,11 +12,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteContent.meta.canonicalUrl),
   title: siteContent.meta.title,
   description: siteContent.meta.description,
-  alternates: { canonical: "/", languages: { "zh-HK": "/", en: "/en/", "zh-CN": "/zh-cn/", "x-default": "/" } },
+  alternates: { canonical: "/", languages: { en: "/", "zh-HK": "/zh-hk/", "zh-CN": "/zh-cn/", "x-default": "/" } },
   applicationName: "Mantle Intelligence",
   openGraph: {
     type: "website",
-    locale: "zh_HK",
+    locale: "en_GB",
     url: "/",
     title: siteContent.meta.title,
     description: siteContent.meta.description,
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="zh-HK">
+    <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
         {children}
         <Analytics />

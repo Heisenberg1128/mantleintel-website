@@ -157,15 +157,18 @@ test("public navigation uses native links rather than the hosted client router",
   }
 });
 
- test("first visit renders Hong Kong Chinese and keeps an English home", async () => {
+test("first visit renders English by default and keeps Traditional Chinese and /en/ homes", async () => {
   const html = await (await render("/")).text();
-  assert.match(html, /<html lang="zh-HK">/);
-  assert.match(html, /用 AI 做事，公司全程掌握/);
-  assert.match(html, /預約/);
-  assert.ok(html.indexOf('class="brand-plate brand-plate-localized"') < html.indexOf('class="hk-hero-headline"'));
-  assert.match(html, /href="\/en\/"[^>]*hrefLang="en"/);
-  assert.match(html, /href="\/zh-hk\/contact\/"/);
-  assert.doesNotMatch(html, /信任不是預設條件|AI 賦能|申請試點|洽談試用|讓/);
-  const english = await (await render("/en/")).text();
-  assert.match(english, /Trust is not assumed/);
- });
+  assert.match(html, /<html lang="en">/);
+  assert.match(html, /Trust is not assumed/);
+  assert.match(html, /href="\/zh-hk\/"[^>]*hrefLang="zh-Hant"/);
+  assert.match(html, /href="\/zh-cn\/"[^>]*hrefLang="zh-Hans"/);
+  assert.match(html, /href="\/contact\/"/);
+  const zhHk = await (await render("/zh-hk/")).text();
+  assert.match(zhHk, /用 AI 做事，公司全程掌握/);
+  assert.match(zhHk, /預約/);
+  assert.match(zhHk, /href="\/"[^>]*hrefLang="en"/);
+  assert.doesNotMatch(zhHk, /信任不是預設條件|AI 賦能|申請試點|洽談試用|讓/);
+  const englishAlias = await (await render("/en/")).text();
+  assert.match(englishAlias, /Trust is not assumed/);
+});

@@ -3,7 +3,7 @@ import { siteContent } from "./site";
 export type Locale = "en" | "zh-hk" | "zh-cn";
 export type PublicRoute = "" | "product" | "how-it-works" | "use-cases" | "vision" | "company" | "contact" | "privacy" | "terms";
 
-export const locales: Locale[] = ["zh-hk", "en", "zh-cn"];
+export const locales: Locale[] = ["en", "zh-hk", "zh-cn"];
 
 export const localeInfo = {
   en: { short: "EN", label: "English", htmlLang: "en" },
@@ -13,7 +13,7 @@ export const localeInfo = {
 
 export function localizedPath(locale: Locale, route: PublicRoute = "") {
   const suffix = route ? `${route}/` : "";
-  return locale === "en" ? (route ? `/${suffix}` : "/en/") : `/${locale}/${suffix}`;
+  return locale === "en" ? `/${suffix}` : `/${locale}/${suffix}`;
 }
 
 const experienceLogos = siteContent.foundingTeam.experienceLogos;
