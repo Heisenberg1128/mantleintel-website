@@ -70,7 +70,8 @@ export const siteContent = {
     { title: "Permissions", status: "Architecture in development", body: "Align access and actions with organisational authority—not simply model capability." },
   ],
   useCases: [
-    { title: "Document review", body: "Review a funding application while removing personal and banking details that are unnecessary to the task." },
+    { title: "Executive & project reporting (Mantle Delivery)", body: "Turn weekly project updates and RAID logs into approved executive briefings, sign-off emails and editable Steering Committee PowerPoint packs without exposing confidential client, vendor or regulatory details." },
+    { title: "Document review", body: "Review a credit or funding application while removing personal, banking and internal pricing details that are unnecessary to the task." },
     { title: "Internal analysis", body: "Summarise internal material without unnecessarily exposing employee, customer or transaction-level information." },
     { title: "Professional services", body: "Use approved AI models while applying firm-specific rules to client information and external sharing." },
     { title: "Research and education", body: "Work across sensitive research, administrative and institutional documents with clearer controls and accountability." },

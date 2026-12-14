@@ -1,3 +1,4 @@
+import { DeliveryShowcase } from "./DeliveryShowcase";
 import { ExperienceLogos } from "./ExperienceLogos";
 import { Footer } from "./Footer";
 import { GovernancePlanes } from "./GovernancePlanes";
@@ -113,6 +114,7 @@ export function PublicHome({ locale = "en" }: { locale?: Locale }) {
 
         <section className="future-section section-pad" id="vision">
           <div className="shell future-grid"><div className="section-heading"><p className="eyebrow">{c.future.eyebrow}</p><h2>{c.future.headline}</h2></div><div className="future-copy"><p>{c.future.body}</p><strong>{c.future.statement}</strong><small>{c.future.disclaimer}</small></div></div>
+          <div className="shell"><DeliveryShowcase locale={locale} /></div>
           <div className="shell authority-sequence" aria-label={c.future.statement}>{p.sequence.map((item, index) => <span key={item}>{item}{index < p.sequence.length - 1 && <i aria-hidden="true">→</i>}</span>)}</div>
         </section>
 
@@ -182,6 +184,7 @@ export function PublicVision({ locale = "en" }: { locale?: Locale }) {
   const c = contentByLocale[locale]; const p = pageCopy[locale].vision;
   return <MarketingPage locale={locale} route="vision" eyebrow={p.eyebrow} title={p.title} intro={p.intro}>
     <section className="route-section vision-now"><div className="shell two-era"><article><span>{p.today}</span><h2>{p.todayTitle}</h2><p>{p.todayBody}</p></article><article><span>{p.tomorrow}</span><h2>{p.tomorrowTitle}</h2><p>{p.tomorrowBody}</p></article></div></section>
+    <section className="route-section"><div className="shell"><DeliveryShowcase locale={locale} /></div></section>
     <section className="route-section route-paper"><div className="shell"><div className="section-heading narrow"><p className="eyebrow">{p.planesEyebrow}</p><h2>{p.planesTitle}</h2><p>{c.future.disclaimer}</p></div><GovernancePlanes locale={locale} /></div></section>
     <PilotCta locale={locale} />
   </MarketingPage>;

@@ -172,3 +172,15 @@ test("first visit renders English by default and keeps Traditional Chinese and /
   const englishAlias = await (await render("/en/")).text();
   assert.match(englishAlias, /Trust is not assumed/);
 });
+
+test("Mantle Delivery flagship workroom renders in all three languages", async () => {
+  const en = await (await render("/")).text();
+  assert.match(en, /Mantle Delivery: governed AI for executive project reporting/);
+  assert.match(en, /Plan on a Page \(POAP\)/);
+  const zhHk = await (await render("/zh-hk/")).text();
+  assert.match(zhHk, /Mantle Delivery：受管控的項目匯報與高層審批 AI 助手/);
+  assert.match(zhHk, /單頁計劃書（POAP）/);
+  const zhCn = await (await render("/zh-cn/")).text();
+  assert.match(zhCn, /Mantle Delivery：受管控的项目汇报与高管审批 AI 助手/);
+  assert.match(zhCn, /单页计划书（POAP）/);
+});
