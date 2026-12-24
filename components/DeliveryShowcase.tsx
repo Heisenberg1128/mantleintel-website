@@ -31,6 +31,27 @@ const deliveryCopy = {
       { name: "Go-Live & hypercare", pct: 35, state: "Pending sign-off" },
     ],
     poapFooter: "Synced to approved project record · Audit ID MNT-DEL-042",
+    horizonKicker: "Mantle Control Plane Horizon · From Data to Decisions to Agent Spend",
+    horizon: [
+      {
+        stage: "Now · Live prototype",
+        tone: "green",
+        title: "1. Data Governance",
+        body: "Control what AI models see and receive before any prompt or confidential file leaves.",
+      },
+      {
+        stage: "Next · Pilot concept",
+        tone: "blue",
+        title: "2. Decision Governance",
+        body: "Scoped Agent Workrooms (Mantle Delivery) for executive briefs, POAP packs and dual sign-offs.",
+      },
+      {
+        stage: "Future · Roadmap vision",
+        tone: "amber",
+        title: "3. Action & Spend Governance",
+        body: "Non-custodial spend caps, vendor allowlists and Finance approvals as teams deploy autonomous AI agents.",
+      },
+    ],
     disclaimer: "Illustrative concept using synthetic project data — available for scoped design-partner pilots.",
   },
   "zh-hk": {
@@ -63,6 +84,27 @@ const deliveryCopy = {
       { name: "上線及護航期", pct: 35, state: "待審批" },
     ],
     poapFooter: "與核准項目紀錄同步 · 審計編號 MNT-DEL-042",
+    horizonKicker: "Mantle 企業管控平台演進 · 由資料管控、決策簽批，延伸至 AI 助手開支守則",
+    horizon: [
+      {
+        stage: "現已推出 · 互動原型",
+        tone: "green",
+        title: "1. 資料管控",
+        body: "在任何指令或機密文件傳送前，清晰掌控 AI 模型可讀取的內容。",
+      },
+      {
+        stage: "下一階段 · 概念試行",
+        tone: "blue",
+        title: "2. 決策與審批管控",
+        body: "透過受管控 AI 助手工作室（Mantle Delivery）生成高層摘要、POAP 簡報及雙重正式簽批。",
+      },
+      {
+        stage: "未來方向 · 路線圖願景",
+        tone: "amber",
+        title: "3. 行動與開支管控",
+        body: "以非託管方式為企業 AI 助手設定消費上限、核准供應商名單及財務審批閘口。",
+      },
+    ],
     disclaimer: "以上為使用虛構項目資料的概念示範，現正開放設計夥伴試行討論。",
   },
   "zh-cn": {
@@ -95,6 +137,27 @@ const deliveryCopy = {
       { name: "上线及护航期", pct: 35, state: "待审批" },
     ],
     poapFooter: "与核准项目记录同步 · 审计编号 MNT-DEL-042",
+    horizonKicker: "Mantle 企业管控平台演进 · 从数据管控、决策签批，延伸至智能代理开支守则",
+    horizon: [
+      {
+        stage: "现已推出 · 交互原型",
+        tone: "green",
+        title: "1. 数据管控",
+        body: "在任何指令或机密文件发送前，清晰掌控 AI 模型可读取的内容。",
+      },
+      {
+        stage: "下一阶段 · 概念试点",
+        tone: "blue",
+        title: "2. 决策与审批管控",
+        body: "通过受管控智能代理工作室（Mantle Delivery）生成高管摘要、POAP 汇报与双重正式签批。",
+      },
+      {
+        stage: "未来方向 · 路线图愿景",
+        tone: "amber",
+        title: "3. 行动与开支管控",
+        body: "以非托管方式为企业 AI 代理设定消费上限、核准供应商名单及财务审批闸口。",
+      },
+    ],
     disclaimer: "以上为使用虚构项目数据的概念演示，现正开放设计伙伴试点讨论。",
   },
 } as const;
@@ -168,6 +231,19 @@ export function DeliveryShowcase({ locale = "en" }: { locale?: Locale }) {
           </ul>
           <footer>{d.poapFooter}</footer>
         </article>
+      </div>
+
+      <div className="control-horizon" aria-label={d.horizonKicker}>
+        <p className="control-horizon-kicker">{d.horizonKicker}</p>
+        <div className="control-horizon-grid">
+          {d.horizon.map((item) => (
+            <article key={item.title} className="control-horizon-card">
+              <span className={`control-horizon-pill control-horizon-pill-${item.tone}`}>{item.stage}</span>
+              <strong>{item.title}</strong>
+              <p>{item.body}</p>
+            </article>
+          ))}
+        </div>
       </div>
 
       <p className="delivery-disclaimer">{d.disclaimer}</p>

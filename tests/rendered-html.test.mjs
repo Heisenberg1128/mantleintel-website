@@ -81,9 +81,9 @@ test("pilot enquiries submit privately to both configured recipients", async () 
   assert.doesNotMatch(contactHtml, /mailto:|@aqtif\.com/);
 
   const handler = await readFile(new URL("../public/contact-submit.php", import.meta.url), "utf8");
-  assert.match(handler, /contact@aqtif\.com/);
+  assert.match(handler, /developer@aqtif\.com/);
   assert.match(handler, /alfredlee2015@gmail\.com/);
-  assert.doesNotMatch(handler, /alfred@aqtif\.com/);
+  assert.doesNotMatch(handler, /contact@aqtif\.com|alfred@aqtif\.com/);
 });
 
 test("all corporate routes render directly", async () => {

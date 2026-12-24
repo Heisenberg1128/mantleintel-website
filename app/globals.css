@@ -1118,6 +1118,52 @@ h1, h2, h3 { color: var(--blue-deep); }
   font-size: 11px;
   color: var(--ink-soft);
 }
+.control-horizon {
+  margin-top: 22px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: #f2f7f5;
+  border: 1px solid #cbe0d8;
+}
+.control-horizon-kicker {
+  margin: 0 0 12px;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--green);
+}
+.control-horizon-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.control-horizon-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #d4e1dd;
+}
+.control-horizon-pill {
+  align-self: flex-start;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.control-horizon-pill-green { background: #e5f4ee; color: #136f52; }
+.control-horizon-pill-blue { background: #e8f0fa; color: #1b4d8c; }
+.control-horizon-pill-amber { background: #fdf4e3; color: #8a5400; }
+.control-horizon-card strong { font-size: 15px; color: var(--ink); }
+.control-horizon-card p { margin: 0; font-size: 13px; line-height: 1.5; color: var(--ink-soft); }
+
 .delivery-disclaimer {
   margin: 18px 0 0;
   font-size: 13px;
@@ -1127,6 +1173,7 @@ h1, h2, h3 { color: var(--blue-deep); }
 @media (max-width: 960px) {
   .delivery-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .delivery-mockups { grid-template-columns: 1fr; }
+  .control-horizon-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
   .delivery-showcase { padding: 22px; }
