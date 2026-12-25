@@ -10,7 +10,7 @@ export const deploymentCopy = {
     options: [
       { name: "Mantle Managed", label: "Fastest to launch", description: "Mantle provides and runs the workspace, approved AI connection and product updates. Your team signs in and starts working without setting up its own model account.", features: ["Mantle-managed AI and infrastructure", "Built-in data treatment, approvals and records", "Simple onboarding for teams"], audience: "SMEs, professional teams and first pilots" },
       { name: "Mantle Private Cloud", label: "Dedicated environment", description: "Mantle is deployed in a dedicated cloud environment with the organisation's chosen region, storage and access controls. Mantle can operate it with the client's technology team.", features: ["Dedicated application and data environment", "Customer-selected region, storage and keys", "Stronger network and access controls"], audience: "Banks, law firms and regulated organisations" },
-      { name: "Bring Your Own Model", label: "Maximum model choice", description: "Connect an existing commercial or privately hosted model to Mantle. Employees keep one familiar workspace while the organisation keeps its model contract, account and routing choices.", features: ["Use an existing model account or private model", "Keep Mantle policies, approvals and records", "Change model routes without retraining staff"], audience: "Organisations with existing AI contracts or internal models" },
+      { name: "Bring Your Own Model", label: "Maximum model choice", description: "Connect OpenAI, Anthropic Claude, Google Gemini, Microsoft Azure OpenAI or privately hosted models with AES-256 encrypted server-side keys. Employees keep one familiar workspace while the organisation retains its own contracts and routing policies.", features: ["Live encrypted BYOM keys (OpenAI, Claude, Gemini, Azure)", "Keep Mantle policies, custom watchlists, approvals and audit logs", "Switch model routes without retraining staff"], audience: "Organisations with existing AI contracts or internal models" },
     ],
   },
   "zh-hk": {
@@ -22,7 +22,7 @@ export const deploymentCopy = {
     options: [
       { name: "Mantle Managed", label: "最快開始使用", description: "Mantle 負責準備及管理工作平台、獲准使用的 AI 連接和系統更新。團隊登入即可使用，毋須自行開設或設定模型帳戶。", features: ["AI 及系統由 Mantle 管理", "內置資料處理、審批及使用紀錄", "團隊可快速開始試用"], audience: "中小企、專業團隊及首次 AI 試行" },
       { name: "Mantle Private Cloud", label: "專屬環境", description: "Mantle 部署在公司的專屬雲端環境，可按要求選擇地區、儲存方式及存取權限，並由 Mantle 與客戶的技術團隊共同管理。", features: ["專屬應用程式及資料環境", "按客戶要求設定地區、儲存及密鑰", "更嚴格的網絡及存取管控"], audience: "銀行、律師事務所及受監管機構" },
-      { name: "Bring Your Own Model", label: "模型選擇更靈活", description: "把公司現有的商用或內部 AI 模型連接至 Mantle。員工繼續使用同一個工作平台，公司則保留自己的模型合約、帳戶及路由選擇。", features: ["使用現有模型帳戶或內部模型", "保留 Mantle 的管控、審批及紀錄", "更換模型時毋須員工重新學習"], audience: "已有 AI 合約、雲端服務或內部模型的公司" },
+      { name: "Bring Your Own Model", label: "模型選擇更靈活", description: "透過 AES-256 伺服器加密密鑰即時連接 OpenAI、Anthropic Claude、Google Gemini、Microsoft Azure OpenAI 或企業內部模型。員工繼續使用同一個工作平台，公司保留原有合約及路由規則。", features: ["支援 OpenAI、Claude、Gemini 及 Azure 企業加密密鑰", "保留 Mantle 政策、自訂監察詞彙、審批及審計紀錄", "更換模型時毋須員工重新學習"], audience: "已有 AI 合約、雲端服務或內部模型的公司" },
     ],
   },
   "zh-cn": {
@@ -34,7 +34,7 @@ export const deploymentCopy = {
     options: [
       { name: "Mantle Managed", label: "最快开始使用", description: "Mantle 负责准备及管理工作平台、已批准的 AI 连接和系统更新。团队登录即可使用，无需自行开设或配置模型账户。", features: ["AI 及系统由 Mantle 管理", "内置数据处理、审批及使用记录", "团队可快速开始试用"], audience: "中小企业、专业团队及首次 AI 试点" },
       { name: "Mantle Private Cloud", label: "专属环境", description: "Mantle 部署在企业的专属云端环境，可按要求选择地区、存储方式及访问权限，并由 Mantle 与客户的技术团队共同管理。", features: ["专属应用及数据环境", "按客户要求配置地区、存储及密钥", "更严格的网络及访问管控"], audience: "银行、律师事务所及受监管机构" },
-      { name: "Bring Your Own Model", label: "模型选择更灵活", description: "把企业现有的商用或内部 AI 模型连接至 Mantle。员工继续使用同一个工作平台，企业则保留自己的模型合同、账户及路由选择。", features: ["使用现有模型账户或内部模型", "保留 Mantle 的管控、审批及记录", "更换模型时无需员工重新学习"], audience: "已有 AI 合同、云服务或内部模型的企业" },
+      { name: "Bring Your Own Model", label: "模型选择更灵活", description: "通过 AES-256 服务器端加密密钥实时接入 OpenAI、Anthropic Claude、Google Gemini、Microsoft Azure OpenAI 或私有部署模型。员工继续使用同一工作平台，企业完整保留自有合同与路由策略。", features: ["支持 OpenAI、Claude、Gemini 与 Azure 加密密钥直连", "保留 Mantle 策略、自定义词库、审批与审计记录", "切换模型路线无需员工重新学习"], audience: "已有 AI 合同、云服务或内部模型的企业" },
     ],
   },
 } as const satisfies Record<Locale, object>;
@@ -50,14 +50,14 @@ export const pageCopy = {
       sequence: ["See", "Propose", "Approve", "Act", "Evidence"],
     },
     product: {
-      eyebrow: "Employee AI Workspace · Current prototype", title: "Useful AI work, through a trusted boundary.", intro: "Ask, attach and analyse in one workspace. Mantle makes the controls visible before an approved model receives the exact payload, so trust can be verified rather than assumed.",
-      demoEyebrow: "Product demonstration", demoTitle: "See what leaves Mantle.", controlsEyebrow: "Control language", controlsTitle: "Clear treatments. Exact consequences.", capabilitiesEyebrow: "Product capabilities", capabilitiesTitle: "Control around intelligence.", architectureEyebrow: "Architecture in development", architectureTitle: "Data → AI → action governance.",
+      eyebrow: "Enterprise AI Platform · AI Workspace & Mantle Delivery", title: "Useful AI work, through a trusted boundary.", intro: "Two daily enterprise modules in one platform: Governed AI Workspace (prompts, documents, custom policy watchlists and live multi-provider BYOM) and Mantle Delivery (executive project tracking, Budget vs. Actual, dual sign-offs and 08:30 HKT briefs).",
+      demoEyebrow: "Product walkthrough", demoTitle: "See what leaves Mantle.", controlsEyebrow: "Control language", controlsTitle: "Clear treatments. Exact consequences.", capabilitiesEyebrow: "Product capabilities", capabilitiesTitle: "Control around intelligence.", architectureEyebrow: "Control plane architecture", architectureTitle: "Data → AI → action governance.",
     },
     how: { eyebrow: "How it works", title: "AI understands. Policy authorises. Evidence earns trust.", intro: "Mantle lets the task proceed while deterministic organisational policy controls data, model access and approvals—and leaves evidence that people can verify.", planesEyebrow: "Three governed planes", planesTitle: "Control what AI can see, receive and do." },
     cases: { eyebrow: "Use cases", title: "Put AI to work where trust matters most.", intro: "Start with one practical workflow where AI creates value and data, permissions or accountability cannot be left to assumption." },
     vision: {
       eyebrow: "Vision", title: "Intelligence will become abundant. Trust and authority will not.", intro: "The scarce enterprise layer is becoming context, permissions, authority and evidence—not access to another model.",
-      today: "Today · Current prototype", todayTitle: "Govern what AI can see and use.", todayBody: "The Employee AI Workspace governs prompts, documents, data treatments, approved model routes and safe evidence.",
+      today: "Today · Live Platform", todayTitle: "Govern what AI can see, route and decide.", todayBody: "AI Workspace and Mantle Delivery govern prompts, documents, custom policy watchlists, live multi-provider BYOM routing, Budget vs. Actual project tracking, dual sign-offs and immutable audit evidence.",
       tomorrow: "Tomorrow · Future direction", tomorrowTitle: "Govern what AI agents can do.", tomorrowBody: "Agent Workrooms are a direction under development for proposed actions, approvals, expiring authority and evidence.",
       planesEyebrow: "Data → AI → action", planesTitle: "A control layer for increasingly capable systems.",
     },
@@ -96,14 +96,14 @@ export const pageCopy = {
       sequence: ["查看", "建議", "批准", "執行", "記錄"],
     },
     product: {
-      eyebrow: "企業 AI 工作平台 · 產品示範", title: "審閱文件、分析資料、草擬內容，都在一個平台完成。", intro: "上載文件並說明要做甚麼。Mantle 會先檢查敏感資料，你可以查看內容，再交給公司批准的 AI。結果會列出資料來源，方便檢查。",
-      demoEyebrow: "產品示範", demoTitle: "交給 AI 前，先看看有甚麼內容。", controlsEyebrow: "資料處理", controlsTitle: "哪些資料保留、隱藏或刪除，由你決定。", capabilitiesEyebrow: "產品功能", capabilitiesTitle: "由檢查資料到人手批准，每一步都看得見。", architectureEyebrow: "開發中的功能", architectureTitle: "管理資料、AI 及操作。",
+      eyebrow: "企業 AI 治理與項目平台 · 現已推出", title: "審閱文件、追蹤項目、管理審批，都在一個平台完成。", intro: "單一平台涵蓋兩大日常模組：受管控 AI 文件平台（提示詞與文件篩查、自訂機密詞彙及多模型加密 BYOM）及 Mantle Delivery 項目追蹤（高層視覺總覽、預算對實際開支、雙重簽批及 08:30 早報）。",
+      demoEyebrow: "產品導覽", demoTitle: "交給 AI 前，先看看有甚麼內容。", controlsEyebrow: "資料處理", controlsTitle: "哪些資料保留、隱藏或刪除，由你決定。", capabilitiesEyebrow: "產品功能", capabilitiesTitle: "由檢查資料到雙重審批，每一步都看得見。", architectureEyebrow: "管控平台架構", architectureTitle: "管理資料、AI 及操作。",
     },
     how: { eyebrow: "如何運作", title: "上載文件、檢查資料、查看結果，每一步都清楚。", intro: "Mantle 先檢查資料，再由你確認交給 AI 的內容。有需要時，結果會交給指定人員批准。", planesEyebrow: "三個管理重點", planesTitle: "清楚管理 AI 可以看見、收到和執行甚麼。" },
     cases: { eyebrow: "應用例子", title: "用 AI 處理重要工作。", intro: "無論是審閱文件還是分析內部資料，Mantle 都會按公司的要求保護資料及管理審批。" },
     vision: {
       eyebrow: "未來發展", title: "AI 可以做得更多，公司仍要控制每一步。", intro: "當 AI 開始處理更多工作，公司需要清楚設定它可以使用哪些資料、執行哪些操作，以及何時要由人批准。",
-      today: "現在 · 產品示範", todayTitle: "管理 AI 可以看見和使用甚麼。", todayBody: "在同一個平台輸入工作要求、加入文件、確認分享哪些資料，並查看 AI 使用及審批紀錄。",
+      today: "現在 · 核心平台已推出", todayTitle: "管理 AI 可以看見、連接及協助決策的內容。", todayBody: "透過 AI 文件平台及 Mantle Delivery，統一管控敏感資料、多模型加密連接、項目進度與預算及雙重簽批紀錄。",
       tomorrow: "下一步 · 開發方向", tomorrowTitle: "管理 AI 可以執行甚麼。", tomorrowBody: "Agent Workrooms 會由 AI 提出操作建議，再由指定人員批准，並記錄每次操作。",
       planesEyebrow: "資料 → AI → 操作", planesTitle: "每次 AI 操作都有清楚權限及紀錄。",
     },
@@ -142,14 +142,14 @@ export const pageCopy = {
       sequence: ["查看", "建议", "批准", "执行", "留证"],
     },
     product: {
-      eyebrow: "员工 AI 工作空间 · 现有原型", title: "让实际 AI 工作，在可信边界内完成。", intro: "在同一工作空间提出问题、添加附件并进行分析。Mantle 先展示并执行数据管控，再将实际批准内容发送给合规模型，让信任有据可查。",
-      demoEyebrow: "产品演示", demoTitle: "清楚看到哪些内容会离开 Mantle。", controlsEyebrow: "处理方式", controlsTitle: "简单清晰的选项，对应明确结果。", capabilitiesEyebrow: "产品能力", capabilitiesTitle: "为 AI 建立完整控制。", architectureEyebrow: "架构开发中", architectureTitle: "数据 → AI → 行动治理。",
+      eyebrow: "企业 AI 治理与项目平台 · 现已上线", title: "让实际 AI 工作，在可信边界内完成。", intro: "单一平台整合两大核心模块：受管控 AI 文档工作空间（提示词与文档筛查、自定义机密词库与多模型加密 BYOM）及 Mantle Delivery 项目追踪（高管可视化总览、预算对比实际支出、双重签批与 08:30 早报）。",
+      demoEyebrow: "产品导览", demoTitle: "清楚看到哪些内容会离开 Mantle。", controlsEyebrow: "处理方式", controlsTitle: "简单清晰的选项，对应明确结果。", capabilitiesEyebrow: "产品能力", capabilitiesTitle: "为 AI 建立完整控制。", architectureEyebrow: "管控平台架构", architectureTitle: "数据 → AI → 行动治理。",
     },
     how: { eyebrow: "工作原理", title: "AI 负责理解，政策负责授权，证据建立信任。", intro: "Mantle 让工作继续进行，同时以企业政策管控数据、模型访问和审批，并留下可验证记录。", planesEyebrow: "三个治理层面", planesTitle: "管控 AI 可以看到、接收和执行什么。" },
     cases: { eyebrow: "应用场景", title: "在最需要信任的工作中充分利用 AI。", intro: "从一个实际工作流开始：AI 能创造价值，而数据、权限和问责不能依靠假设。" },
     vision: {
       eyebrow: "愿景", title: "智能将越来越普及，但信任与授权仍然稀缺。", intro: "企业真正需要掌握的，不是再多一个模型，而是上下文、权限、授权与证据。",
-      today: "今天 · 现有原型", todayTitle: "管控 AI 可以看到和使用什么。", todayBody: "员工 AI 工作空间管控提示、文件、数据处理方式、获批准模型路由和安全证据。",
+      today: "今天 · 核心平台已上线", todayTitle: "管控 AI 可以看到、连接并辅助决策的内容。", todayBody: "AI 文档工作空间与 Mantle Delivery 统一管控提示词、文档、自定义词库、多模型加密路由、项目预算追踪、双重签批与完整审计证据。",
       tomorrow: "未来 · 发展方向", tomorrowTitle: "管控 AI 智能体可以执行什么。", tomorrowBody: "Agent Workrooms 将探索建议行动、审批、限时授权和审计证据。",
       planesEyebrow: "数据 → AI → 行动", planesTitle: "为能力不断提升的系统建立控制层。",
     },
