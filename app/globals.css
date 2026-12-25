@@ -1179,3 +1179,164 @@ h1, h2, h3 { color: var(--blue-deep); }
   .delivery-showcase { padding: 22px; }
   .delivery-steps { grid-template-columns: 1fr; }
 }
+
+
+/* ===== 60-SECOND INTERACTIVE GOVERNANCE SANDBOX ===== */
+.sandbox-section {
+  background: var(--surface, #f6f7f9);
+}
+.sandbox-card {
+  margin-top: 2rem;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.05);
+}
+.sandbox-scenarios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+.sandbox-scenarios button {
+  padding: 0.5rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.sandbox-scenarios button.active {
+  background: #0f172a;
+  border-color: #0f172a;
+  color: #ffffff;
+}
+.sandbox-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+.sandbox-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.sandbox-pane-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+}
+.sandbox-pane-head strong {
+  color: #0f172a;
+}
+.sandbox-pane-head span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #475569;
+}
+.sandbox-pane-head .sandbox-safe-pill {
+  background: #e6f4ec;
+  color: #166534;
+}
+.sandbox-pane textarea,
+.sandbox-pane pre {
+  margin: 0;
+  width: 100%;
+  min-height: 132px;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  background: #f8fafc;
+  color: #0f172a;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+  box-sizing: border-box;
+}
+.sandbox-pane-output pre {
+  background: #f0fdf4;
+  border-color: rgba(22, 101, 52, 0.22);
+}
+.sandbox-controls {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(15, 23, 42, 0.08);
+}
+.sandbox-controls > small {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-bottom: 0.7rem;
+}
+.sandbox-pills {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 0.65rem;
+}
+.sandbox-pill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  background: #f8fafc;
+}
+.sandbox-pill.tone-mask {
+  border-color: rgba(180, 83, 9, 0.28);
+  background: #fffbeb;
+}
+.sandbox-pill.tone-remove {
+  border-color: rgba(185, 28, 28, 0.28);
+  background: #fef2f2;
+}
+.sandbox-pill span {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #64748b;
+}
+.sandbox-pill code {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+.sandbox-pill-btns {
+  display: inline-flex;
+  gap: 3px;
+}
+.sandbox-pill-btns button {
+  padding: 0.25rem 0.45rem;
+  border-radius: 6px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  background: #ffffff;
+  color: #475569;
+  font-size: 0.7rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.sandbox-pill-btns button.active {
+  background: #0f172a;
+  border-color: #0f172a;
+  color: #ffffff;
+}
+.sandbox-footer {
+  margin-top: 1.25rem;
+  display: flex;
+  justify-content: flex-end;
+}

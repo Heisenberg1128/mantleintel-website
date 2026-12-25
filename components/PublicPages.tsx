@@ -7,6 +7,7 @@ import { LegalPage } from "./LegalPage";
 import { MarketingPage } from "./MarketingPage";
 import { PilotCta } from "./PilotCta";
 import { ProductDemo } from "./ProductDemo";
+import { RedactionSandbox } from "./RedactionSandbox";
 import { StrategicEcosystem } from "./StrategicEcosystem";
 import { contentByLocale, interfaceCopy, localizedPath, type Locale } from "../content/i18n";
 import { deploymentCopy, pageCopy } from "../content/pages";
@@ -91,6 +92,8 @@ export function PublicHome({ locale = "en" }: { locale?: Locale }) {
         <section className="boundary-statement" aria-label={c.demo.note}>
           <div className="shell"><span>{p.boundaryLabel}</span><strong>{c.demo.note}</strong><a href={localizedPath(locale, "how-it-works")}>{p.boundaryLink} <span aria-hidden="true">→</span></a></div>
         </section>
+
+        <RedactionSandbox locale={locale} />
 
         <section className="capabilities-section section-pad">
           <div className="shell">
