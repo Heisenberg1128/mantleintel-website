@@ -1,20 +1,20 @@
 {
-  "appBrowserRuntime": "_next/static/chunks/AjK693yQ.js",
-  "appBrowserEntry": "_next/static/chunks/AjK693yQ.js",
-  "appRouteManifest": "_next/static/chunks/DFNn4ObT.js",
+  "appBrowserRuntime": "_next/static/chunks/BQwCkd5a.js",
+  "appBrowserEntry": "_next/static/chunks/BQwCkd5a.js",
+  "appRouteManifest": "_next/static/chunks/DvaSRXPC.js",
   "appClientReferenceChunks": {
     "references": {
-      "32c1683e6cc2": 0,
-      "15c18cfaeeff": 1
+      "15c18cfaeeff": 0,
+      "32c1683e6cc2": 1
     },
     "modules": [
       {
-        "file": "_next/static/chunks/BjI6t2G4.js",
+        "file": "_next/static/chunks/DcT_zkl7.js",
         "imports": [],
         "css": []
       },
       {
-        "file": "_next/static/chunks/DcT_zkl7.js",
+        "file": "_next/static/chunks/q0AcD1El.js",
         "imports": [],
         "css": []
       }
