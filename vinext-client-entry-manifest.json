@@ -4,17 +4,11 @@
   "appRouteManifest": "_next/static/chunks/DvaSRXPC.js",
   "appClientReferenceChunks": {
     "references": {
-      "15c18cfaeeff": 0,
-      "32c1683e6cc2": 1
+      "15c18cfaeeff": 0
     },
     "modules": [
       {
         "file": "_next/static/chunks/DcT_zkl7.js",
-        "imports": [],
-        "css": []
-      },
-      {
-        "file": "_next/static/chunks/q0AcD1El.js",
         "imports": [],
         "css": []
       }
